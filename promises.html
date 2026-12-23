@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<body>
+    <script>
+
+        let response = new Promise(function(resolve, reject) {
+
+            let age = 19;
+
+            if (age > 18) {
+                resolve("fulfilled");
+            }
+            else {
+                reject("rejected");
+            }
+
+        });
+
+        async function display() {
+
+            try {
+                let result = await response;
+                console.log(result);
+            }
+            catch(error) {
+                console.log(error);
+            }
+
+        }
+
+        display();
+
+    </script>
+</body>
+</html>
